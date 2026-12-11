@@ -96,6 +96,10 @@
           2455,
           2380
         ]
+      ],
+      "category": "boss",
+      "items": [
+        "坦克"
       ]
     },
     {
@@ -188,6 +192,10 @@
           1458,
           2800
         ]
+      ],
+      "category": "boss",
+      "items": [
+        "坦克"
       ]
     },
     {
@@ -264,6 +272,10 @@
           2135,
           1940
         ]
+      ],
+      "category": "boss",
+      "items": [
+        "坦克"
       ]
     },
     {
@@ -356,7 +368,2771 @@
           2883,
           2690
         ]
+      ],
+      "category": "boss",
+      "items": [
+        "坦克"
       ]
+    },
+    {
+      "id": "mat-airbase",
+      "name": "长山空军基地",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "biomaterials",
+        "detonators",
+        "electronic-sensors",
+        "reactive-metals",
+        "binding-catalyst",
+        "printed-circuit-board",
+        "stock-rod",
+        "structural-alloy",
+        "high-tenacity-fibers",
+        "alloyed-plating",
+        "ballistic-fabric",
+        "power-regulator",
+        "stabilized-reagents",
+        "volatile-explosives",
+        "experimental-compounds",
+        "infantry-invasion-plans"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          846,
+          2302
+        ],
+        [
+          868,
+          2244
+        ],
+        [
+          909,
+          2185
+        ],
+        [
+          955,
+          2138
+        ],
+        [
+          992,
+          2110
+        ],
+        [
+          1043,
+          2109
+        ],
+        [
+          1104,
+          2145
+        ],
+        [
+          1142,
+          2179
+        ],
+        [
+          1191,
+          2228
+        ],
+        [
+          1180,
+          2276
+        ],
+        [
+          1144,
+          2305
+        ],
+        [
+          1134,
+          2354
+        ],
+        [
+          1102,
+          2400
+        ],
+        [
+          1048,
+          2424
+        ],
+        [
+          994,
+          2445
+        ],
+        [
+          949,
+          2440
+        ],
+        [
+          906,
+          2396
+        ],
+        [
+          852,
+          2375
+        ],
+        [
+          823,
+          2345
+        ]
+      ],
+      "grid": "B5",
+      "note": "搜查机库和维修区的工具箱及军用储物柜，也检查军械库与营房的货架。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-deadtown",
+      "name": "鬼村",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "cpu",
+        "stock-rod",
+        "structural-alloy",
+        "nylon-cloth",
+        "comms-module",
+        "nylon-laminate",
+        "turned-components",
+        "regional-combat-notes",
+        "infantry-invasion-plans"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1068,
+          2784
+        ],
+        [
+          1092,
+          2735
+        ],
+        [
+          1118,
+          2682
+        ],
+        [
+          1133,
+          2646
+        ],
+        [
+          1157,
+          2614
+        ],
+        [
+          1167,
+          2578
+        ],
+        [
+          1194,
+          2564
+        ],
+        [
+          1230,
+          2568
+        ],
+        [
+          1254,
+          2590
+        ],
+        [
+          1242,
+          2636
+        ],
+        [
+          1276,
+          2619
+        ],
+        [
+          1307,
+          2629
+        ],
+        [
+          1338,
+          2650
+        ],
+        [
+          1357,
+          2674
+        ],
+        [
+          1344,
+          2721
+        ],
+        [
+          1329,
+          2766
+        ],
+        [
+          1305,
+          2791
+        ],
+        [
+          1276,
+          2816
+        ],
+        [
+          1232,
+          2846
+        ],
+        [
+          1197,
+          2834
+        ],
+        [
+          1182,
+          2796
+        ],
+        [
+          1125,
+          2797
+        ],
+        [
+          1096,
+          2808
+        ]
+      ],
+      "grid": "B7",
+      "note": "东侧河岸高处的楼房上层电脑可出 CPU 和通讯模块。尼龙材料查地下拘留区；区域作战笔记及入侵计划查「信号破坏者」动态行动奖励。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin https://gl.ali213.net/html/2026-10/1818541.html https://dmzmap.com/guides/deadtown-hillside-facade-buildings",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-imjin",
+      "name": "临津农场",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "electronic-sensors",
+        "rigid-synthetics",
+        "nylon-cloth",
+        "nitro-compounds",
+        "nylon-laminate",
+        "volatile-explosives",
+        "experimental-compounds"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1442,
+          2837
+        ],
+        [
+          1459,
+          2800
+        ],
+        [
+          1517,
+          2749
+        ],
+        [
+          1546,
+          2743
+        ],
+        [
+          1584,
+          2774
+        ],
+        [
+          1629,
+          2783
+        ],
+        [
+          1655,
+          2811
+        ],
+        [
+          1683,
+          2825
+        ],
+        [
+          1712,
+          2838
+        ],
+        [
+          1693,
+          2854
+        ],
+        [
+          1655,
+          2880
+        ],
+        [
+          1623,
+          2926
+        ],
+        [
+          1580,
+          2953
+        ],
+        [
+          1545,
+          2931
+        ],
+        [
+          1521,
+          2909
+        ],
+        [
+          1466,
+          2882
+        ],
+        [
+          1450,
+          2861
+        ]
+      ],
+      "grid": "D7",
+      "note": "硝基化合物及挥发性炸药查储物帐篷和化学品储物柜；其他材料在农场建筑、袋子或地面有目击记录。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-rice-mill",
+      "name": "临津农场碾米厂",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "stock-rod",
+        "turned-components"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1622,
+          2948
+        ],
+        [
+          1632,
+          2933
+        ],
+        [
+          1649,
+          2916
+        ],
+        [
+          1675,
+          2896
+        ],
+        [
+          1694,
+          2883
+        ],
+        [
+          1729,
+          2882
+        ],
+        [
+          1745,
+          2889
+        ],
+        [
+          1755,
+          2902
+        ],
+        [
+          1757,
+          2943
+        ],
+        [
+          1753,
+          2974
+        ],
+        [
+          1728,
+          2994
+        ],
+        [
+          1713,
+          3012
+        ],
+        [
+          1694,
+          3012
+        ],
+        [
+          1676,
+          2994
+        ],
+        [
+          1654,
+          2977
+        ],
+        [
+          1637,
+          2960
+        ]
+      ],
+      "grid": "D8",
+      "note": "在碾米厂查工具箱、工具柜和工业储物柜。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-cheongun",
+      "name": "清云村",
+      "type": "poi",
+      "category": "electronics",
+      "items": [
+        "control-unit",
+        "electronic-sensors",
+        "cpu",
+        "comms-module",
+        "infantry-invasion-plans",
+        "ballistic-flight-logs",
+        "nuclear-program-files"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1947,
+          2001
+        ],
+        [
+          1966,
+          1985
+        ],
+        [
+          1998,
+          1987
+        ],
+        [
+          2018,
+          1999
+        ],
+        [
+          2039,
+          2006
+        ],
+        [
+          2072,
+          2002
+        ],
+        [
+          2107,
+          2001
+        ],
+        [
+          2132,
+          2008
+        ],
+        [
+          2159,
+          2014
+        ],
+        [
+          2188,
+          2024
+        ],
+        [
+          2210,
+          2041
+        ],
+        [
+          2208,
+          2059
+        ],
+        [
+          2189,
+          2080
+        ],
+        [
+          2180,
+          2106
+        ],
+        [
+          2162,
+          2132
+        ],
+        [
+          2132,
+          2142
+        ],
+        [
+          2097,
+          2127
+        ],
+        [
+          2070,
+          2120
+        ],
+        [
+          2031,
+          2111
+        ],
+        [
+          2017,
+          2078
+        ],
+        [
+          1986,
+          2081
+        ],
+        [
+          1955,
+          2068
+        ]
+      ],
+      "grid": "F4",
+      "note": "电子物品查警局缓存、电脑及科技包；情报文件查韩士银行分行金库的保险箱。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin https://dmzmap.com/keys/bank-branch-vault-access",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-casino",
+      "name": "天运赌场 (Heavenly Luck Casino)",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "electronic-sensors",
+        "nylon-cloth",
+        "nylon-laminate",
+        "gold-skull"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2137,
+          1870
+        ],
+        [
+          2159,
+          1868
+        ],
+        [
+          2187,
+          1872
+        ],
+        [
+          2200,
+          1868
+        ],
+        [
+          2226,
+          1865
+        ],
+        [
+          2255,
+          1868
+        ],
+        [
+          2279,
+          1874
+        ],
+        [
+          2290,
+          1892
+        ],
+        [
+          2298,
+          1918
+        ],
+        [
+          2295,
+          1952
+        ],
+        [
+          2280,
+          1972
+        ],
+        [
+          2260,
+          1989
+        ],
+        [
+          2232,
+          1995
+        ],
+        [
+          2186,
+          1996
+        ],
+        [
+          2162,
+          1985
+        ],
+        [
+          2147,
+          1968
+        ],
+        [
+          2137,
+          1950
+        ],
+        [
+          2135,
+          1908
+        ]
+      ],
+      "grid": "F4",
+      "note": "尼龙布与尼龙层压材料查 Mujin Nightclub 的行李袋。金骷髅查赌场金库；电子设备有目击记录。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-hospital",
+      "name": "未来综合医院",
+      "type": "poi",
+      "category": "medical",
+      "items": [
+        "biomaterials",
+        "binding-catalyst",
+        "cpu",
+        "comms-module",
+        "stabilized-reagents",
+        "volatile-explosives"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2189,
+          2176
+        ],
+        [
+          2204,
+          2156
+        ],
+        [
+          2227,
+          2135
+        ],
+        [
+          2249,
+          2125
+        ],
+        [
+          2269,
+          2140
+        ],
+        [
+          2289,
+          2151
+        ],
+        [
+          2315,
+          2167
+        ],
+        [
+          2334,
+          2177
+        ],
+        [
+          2344,
+          2190
+        ],
+        [
+          2329,
+          2205
+        ],
+        [
+          2341,
+          2219
+        ],
+        [
+          2346,
+          2241
+        ],
+        [
+          2330,
+          2256
+        ],
+        [
+          2317,
+          2257
+        ],
+        [
+          2302,
+          2270
+        ],
+        [
+          2295,
+          2272
+        ],
+        [
+          2276,
+          2256
+        ],
+        [
+          2247,
+          2231
+        ],
+        [
+          2221,
+          2210
+        ],
+        [
+          2204,
+          2193
+        ]
+      ],
+      "grid": "F5",
+      "note": "查主楼及室外分诊帐篷的急救箱、药柜和化学品储物柜；电子材料有电脑搜刮记录。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-array",
+      "name": "天王峰天线阵",
+      "type": "poi",
+      "category": "electronics",
+      "items": [
+        "cpu",
+        "comms-module",
+        "power-regulator",
+        "gold-bar"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1997,
+          2505
+        ],
+        [
+          2016,
+          2507
+        ],
+        [
+          2029,
+          2517
+        ],
+        [
+          2044,
+          2521
+        ],
+        [
+          2061,
+          2528
+        ],
+        [
+          2074,
+          2542
+        ],
+        [
+          2077,
+          2570
+        ],
+        [
+          2093,
+          2586
+        ],
+        [
+          2091,
+          2602
+        ],
+        [
+          2073,
+          2612
+        ],
+        [
+          2053,
+          2617
+        ],
+        [
+          2040,
+          2603
+        ],
+        [
+          2025,
+          2600
+        ],
+        [
+          2010,
+          2579
+        ],
+        [
+          2004,
+          2555
+        ],
+        [
+          1996,
+          2541
+        ]
+      ],
+      "grid": "E6",
+      "note": "CPU 与通讯模块查机房服务器及电脑；二楼机房有实测。功率调节器及金条分别查服务器与保险箱。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin https://gl.ali213.net/html/2026-10/1818541.html",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-reactor",
+      "name": "天空核反应堆",
+      "type": "poi",
+      "category": "medical",
+      "items": [
+        "binding-catalyst",
+        "printed-circuit-board",
+        "stock-rod",
+        "power-regulator",
+        "stabilized-reagents",
+        "volatile-explosives"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2754,
+          1874
+        ],
+        [
+          2778,
+          1842
+        ],
+        [
+          2801,
+          1812
+        ],
+        [
+          2830,
+          1787
+        ],
+        [
+          2878,
+          1778
+        ],
+        [
+          2904,
+          1785
+        ],
+        [
+          2938,
+          1806
+        ],
+        [
+          2967,
+          1830
+        ],
+        [
+          2991,
+          1866
+        ],
+        [
+          3005,
+          1912
+        ],
+        [
+          3005,
+          1948
+        ],
+        [
+          2989,
+          1982
+        ],
+        [
+          2957,
+          1999
+        ],
+        [
+          2935,
+          2028
+        ],
+        [
+          2904,
+          2042
+        ],
+        [
+          2877,
+          2034
+        ],
+        [
+          2856,
+          2016
+        ],
+        [
+          2821,
+          1990
+        ],
+        [
+          2792,
+          1965
+        ],
+        [
+          2765,
+          1929
+        ]
+      ],
+      "grid": "I4",
+      "note": "电路板查货架或地面；功率调节器查服务器与化学品储物柜，其他材料为目击记录。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-mall",
+      "name": "努里戈商场",
+      "type": "poi",
+      "category": "chemicals",
+      "items": [
+        "rigid-synthetics",
+        "nitro-compounds",
+        "volatile-explosives"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2566,
+          2363
+        ],
+        [
+          2576,
+          2346
+        ],
+        [
+          2598,
+          2330
+        ],
+        [
+          2626,
+          2324
+        ],
+        [
+          2651,
+          2327
+        ],
+        [
+          2676,
+          2332
+        ],
+        [
+          2703,
+          2337
+        ],
+        [
+          2711,
+          2351
+        ],
+        [
+          2705,
+          2376
+        ],
+        [
+          2696,
+          2397
+        ],
+        [
+          2689,
+          2423
+        ],
+        [
+          2683,
+          2451
+        ],
+        [
+          2690,
+          2463
+        ],
+        [
+          2680,
+          2480
+        ],
+        [
+          2662,
+          2494
+        ],
+        [
+          2638,
+          2496
+        ],
+        [
+          2618,
+          2490
+        ],
+        [
+          2603,
+          2473
+        ],
+        [
+          2585,
+          2456
+        ],
+        [
+          2571,
+          2432
+        ],
+        [
+          2568,
+          2401
+        ]
+      ],
+      "grid": "H6",
+      "note": "在 DRC 实验室找化学品储物柜；在商场区域查袋子和行李。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-wolves",
+      "name": "狼队体育场",
+      "type": "poi",
+      "category": "electronics",
+      "items": [
+        "electronic-sensors",
+        "volatile-explosives"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2261,
+          2746
+        ],
+        [
+          2275,
+          2725
+        ],
+        [
+          2298,
+          2713
+        ],
+        [
+          2326,
+          2711
+        ],
+        [
+          2357,
+          2714
+        ],
+        [
+          2383,
+          2720
+        ],
+        [
+          2404,
+          2727
+        ],
+        [
+          2416,
+          2740
+        ],
+        [
+          2433,
+          2754
+        ],
+        [
+          2443,
+          2774
+        ],
+        [
+          2441,
+          2794
+        ],
+        [
+          2424,
+          2807
+        ],
+        [
+          2406,
+          2820
+        ],
+        [
+          2391,
+          2832
+        ],
+        [
+          2376,
+          2853
+        ],
+        [
+          2358,
+          2863
+        ],
+        [
+          2337,
+          2852
+        ],
+        [
+          2318,
+          2827
+        ],
+        [
+          2300,
+          2810
+        ],
+        [
+          2282,
+          2792
+        ],
+        [
+          2268,
+          2771
+        ]
+      ],
+      "grid": "G7",
+      "note": "电子设备曾在此发现，可优先查科技包及电脑；挥发性炸药为目击记录。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-wharf",
+      "name": "松岛码头",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "rigid-synthetics",
+        "nylon-cloth",
+        "experimental-compounds"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2894,
+          2648
+        ],
+        [
+          2903,
+          2633
+        ],
+        [
+          2919,
+          2629
+        ],
+        [
+          2944,
+          2629
+        ],
+        [
+          2961,
+          2637
+        ],
+        [
+          2969,
+          2658
+        ],
+        [
+          2965,
+          2681
+        ],
+        [
+          2951,
+          2694
+        ],
+        [
+          2946,
+          2711
+        ],
+        [
+          2926,
+          2719
+        ],
+        [
+          2905,
+          2709
+        ],
+        [
+          2890,
+          2694
+        ],
+        [
+          2884,
+          2674
+        ]
+      ],
+      "grid": "I7",
+      "note": "这些材料有松岛码头区域的目击记录，可搜查建筑与行李袋。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-citadel",
+      "name": "第14号政治监狱堡垒 (The Citadel)",
+      "type": "poi",
+      "category": "chemicals",
+      "items": [
+        "nylon-cloth",
+        "nitro-compounds",
+        "nylon-laminate",
+        "volatile-explosives",
+        "experimental-compounds"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1120,
+          1621
+        ],
+        [
+          1137,
+          1603
+        ],
+        [
+          1163,
+          1591
+        ],
+        [
+          1194,
+          1578
+        ],
+        [
+          1231,
+          1577
+        ],
+        [
+          1264,
+          1578
+        ],
+        [
+          1280,
+          1580
+        ],
+        [
+          1292,
+          1598
+        ],
+        [
+          1294,
+          1640
+        ],
+        [
+          1294,
+          1674
+        ],
+        [
+          1295,
+          1711
+        ],
+        [
+          1293,
+          1740
+        ],
+        [
+          1272,
+          1765
+        ],
+        [
+          1251,
+          1780
+        ],
+        [
+          1222,
+          1783
+        ],
+        [
+          1190,
+          1783
+        ],
+        [
+          1158,
+          1786
+        ],
+        [
+          1124,
+          1784
+        ],
+        [
+          1116,
+          1766
+        ],
+        [
+          1116,
+          1727
+        ],
+        [
+          1118,
+          1691
+        ],
+        [
+          1117,
+          1657
+        ]
+      ],
+      "grid": "B3",
+      "note": "尼龙材料查主楼两翼，化学品查监狱庭院的化学品建筑。实验化合物为目击记录。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-netshin",
+      "name": "网新科技园",
+      "type": "poi",
+      "category": "electronics",
+      "items": [
+        "cpu",
+        "comms-module"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2417,
+          2498
+        ],
+        [
+          2427,
+          2488
+        ],
+        [
+          2439,
+          2480
+        ],
+        [
+          2454,
+          2473
+        ],
+        [
+          2465,
+          2474
+        ],
+        [
+          2480,
+          2478
+        ],
+        [
+          2490,
+          2484
+        ],
+        [
+          2496,
+          2492
+        ],
+        [
+          2506,
+          2506
+        ],
+        [
+          2505,
+          2516
+        ],
+        [
+          2489,
+          2518
+        ],
+        [
+          2474,
+          2514
+        ],
+        [
+          2455,
+          2510
+        ],
+        [
+          2438,
+          2505
+        ]
+      ],
+      "grid": "G6",
+      "note": "查机房的服务器、电脑和电脑缓存。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-construction",
+      "name": "河津市施工区",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "stock-rod",
+        "turned-components"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2679,
+          2596
+        ],
+        [
+          2688,
+          2580
+        ],
+        [
+          2703,
+          2576
+        ],
+        [
+          2723,
+          2582
+        ],
+        [
+          2736,
+          2586
+        ],
+        [
+          2751,
+          2584
+        ],
+        [
+          2767,
+          2592
+        ],
+        [
+          2775,
+          2604
+        ],
+        [
+          2777,
+          2622
+        ],
+        [
+          2774,
+          2641
+        ],
+        [
+          2769,
+          2658
+        ],
+        [
+          2765,
+          2672
+        ],
+        [
+          2757,
+          2681
+        ],
+        [
+          2740,
+          2677
+        ],
+        [
+          2723,
+          2673
+        ],
+        [
+          2709,
+          2665
+        ],
+        [
+          2694,
+          2655
+        ],
+        [
+          2683,
+          2641
+        ],
+        [
+          2676,
+          2622
+        ]
+      ],
+      "grid": "H7",
+      "note": "查施工区的工具箱、工具柜和工业储物柜。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/materials https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-tongil",
+      "name": "统一村",
+      "type": "poi",
+      "category": "medical",
+      "items": [
+        "biomaterials",
+        "binding-catalyst"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1637,
+          1707
+        ],
+        [
+          1657,
+          1701
+        ],
+        [
+          1673,
+          1708
+        ],
+        [
+          1692,
+          1721
+        ],
+        [
+          1698,
+          1741
+        ],
+        [
+          1696,
+          1758
+        ],
+        [
+          1708,
+          1773
+        ],
+        [
+          1715,
+          1795
+        ],
+        [
+          1707,
+          1813
+        ],
+        [
+          1686,
+          1817
+        ],
+        [
+          1670,
+          1809
+        ],
+        [
+          1653,
+          1798
+        ],
+        [
+          1641,
+          1809
+        ],
+        [
+          1629,
+          1815
+        ],
+        [
+          1621,
+          1805
+        ],
+        [
+          1627,
+          1788
+        ],
+        [
+          1633,
+          1772
+        ],
+        [
+          1634,
+          1740
+        ]
+      ],
+      "grid": "D3",
+      "note": "生物材料与束缚催化剂均有目击记录；查急救箱、药柜和化学品容器。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-turtle",
+      "name": "乌岩龟岛 (Oamsik Turtle Islands)",
+      "type": "poi",
+      "category": "medical",
+      "items": [
+        "biomaterials",
+        "volatile-explosives"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          3010,
+          2291
+        ],
+        [
+          3022,
+          2279
+        ],
+        [
+          3036,
+          2288
+        ],
+        [
+          3041,
+          2308
+        ],
+        [
+          3039,
+          2328
+        ],
+        [
+          3037,
+          2346
+        ],
+        [
+          3036,
+          2363
+        ],
+        [
+          3042,
+          2382
+        ],
+        [
+          3032,
+          2399
+        ],
+        [
+          3020,
+          2394
+        ],
+        [
+          3014,
+          2370
+        ],
+        [
+          3013,
+          2353
+        ],
+        [
+          3011,
+          2336
+        ],
+        [
+          3005,
+          2316
+        ]
+      ],
+      "grid": "I5",
+      "note": "生物材料及挥发性炸药有目击记录，搜查岛上的容器；来源未注明楼层。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-outskirts",
+      "name": "青云郊区",
+      "type": "poi",
+      "category": "chemicals",
+      "items": [
+        "detonators"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1970,
+          1846
+        ],
+        [
+          1972,
+          1833
+        ],
+        [
+          1988,
+          1821
+        ],
+        [
+          2006,
+          1813
+        ],
+        [
+          2028,
+          1815
+        ],
+        [
+          2043,
+          1821
+        ],
+        [
+          2045,
+          1846
+        ],
+        [
+          2045,
+          1870
+        ],
+        [
+          2047,
+          1892
+        ],
+        [
+          2043,
+          1922
+        ],
+        [
+          2045,
+          1956
+        ],
+        [
+          2042,
+          1988
+        ],
+        [
+          2024,
+          1990
+        ],
+        [
+          2017,
+          1963
+        ],
+        [
+          2018,
+          1937
+        ],
+        [
+          2006,
+          1924
+        ],
+        [
+          1998,
+          1902
+        ],
+        [
+          1987,
+          1885
+        ],
+        [
+          1979,
+          1868
+        ]
+      ],
+      "grid": "E4",
+      "note": "起爆器的目击地点；查工业设施的工具箱和化学品储物柜。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-shoreline",
+      "name": "海岸线车站 (Shoreline Station)",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "rigid-synthetics",
+        "stock-rod",
+        "turned-components"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2855,
+          2376
+        ],
+        [
+          2864,
+          2373
+        ],
+        [
+          2877,
+          2375
+        ],
+        [
+          2884,
+          2371
+        ],
+        [
+          2894,
+          2374
+        ],
+        [
+          2900,
+          2387
+        ],
+        [
+          2899,
+          2402
+        ],
+        [
+          2900,
+          2421
+        ],
+        [
+          2900,
+          2436
+        ],
+        [
+          2893,
+          2443
+        ],
+        [
+          2883,
+          2446
+        ],
+        [
+          2865,
+          2444
+        ],
+        [
+          2854,
+          2438
+        ],
+        [
+          2852,
+          2422
+        ],
+        [
+          2853,
+          2402
+        ]
+      ],
+      "grid": "I6",
+      "note": "合成材料可查袋子与行李；金属零件查工具箱或工业储物柜。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-pier",
+      "name": "松岛栈桥 (Songdo Pier)",
+      "type": "poi",
+      "category": "electronics",
+      "items": [
+        "control-unit"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          3063,
+          2736
+        ],
+        [
+          3073,
+          2725
+        ],
+        [
+          3088,
+          2721
+        ],
+        [
+          3102,
+          2723
+        ],
+        [
+          3112,
+          2730
+        ],
+        [
+          3115,
+          2742
+        ],
+        [
+          3107,
+          2750
+        ],
+        [
+          3102,
+          2764
+        ],
+        [
+          3094,
+          2775
+        ],
+        [
+          3083,
+          2775
+        ],
+        [
+          3073,
+          2769
+        ],
+        [
+          3067,
+          2755
+        ],
+        [
+          3059,
+          2748
+        ]
+      ],
+      "grid": "I7",
+      "note": "有控制单元的目击记录；优先查电脑或科技包。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-dam",
+      "name": "革命大坝",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "alloyed-plating"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1612,
+          1465
+        ],
+        [
+          1630,
+          1459
+        ],
+        [
+          1651,
+          1447
+        ],
+        [
+          1670,
+          1436
+        ],
+        [
+          1686,
+          1422
+        ],
+        [
+          1701,
+          1424
+        ],
+        [
+          1719,
+          1439
+        ],
+        [
+          1722,
+          1457
+        ],
+        [
+          1712,
+          1479
+        ],
+        [
+          1697,
+          1495
+        ],
+        [
+          1677,
+          1509
+        ],
+        [
+          1658,
+          1530
+        ],
+        [
+          1634,
+          1537
+        ],
+        [
+          1627,
+          1516
+        ],
+        [
+          1621,
+          1497
+        ],
+        [
+          1613,
+          1481
+        ]
+      ],
+      "grid": "D2",
+      "note": "有合金装甲目击记录，可搜查军用储物柜。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-alpha",
+      "name": "A据点 (Compound Alpha)",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "stock-rod"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1884,
+          2860
+        ],
+        [
+          1897,
+          2855
+        ],
+        [
+          1902,
+          2844
+        ],
+        [
+          1910,
+          2838
+        ],
+        [
+          1920,
+          2841
+        ],
+        [
+          1927,
+          2828
+        ],
+        [
+          1935,
+          2826
+        ],
+        [
+          1946,
+          2834
+        ],
+        [
+          1953,
+          2846
+        ],
+        [
+          1943,
+          2859
+        ],
+        [
+          1928,
+          2868
+        ],
+        [
+          1921,
+          2881
+        ],
+        [
+          1910,
+          2891
+        ],
+        [
+          1897,
+          2886
+        ],
+        [
+          1887,
+          2875
+        ]
+      ],
+      "grid": "E7",
+      "note": "有枪托连杆目击记录，可查工具箱。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-bravo",
+      "name": "B据点 (Compound Bravo)",
+      "type": "poi",
+      "category": "intel",
+      "items": [
+        "regional-combat-notes"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2101,
+          3011
+        ],
+        [
+          2105,
+          3004
+        ],
+        [
+          2115,
+          3000
+        ],
+        [
+          2122,
+          2996
+        ],
+        [
+          2131,
+          2995
+        ],
+        [
+          2138,
+          3001
+        ],
+        [
+          2141,
+          3010
+        ],
+        [
+          2139,
+          3019
+        ],
+        [
+          2132,
+          3025
+        ],
+        [
+          2130,
+          3038
+        ],
+        [
+          2121,
+          3044
+        ],
+        [
+          2113,
+          3042
+        ],
+        [
+          2103,
+          3038
+        ],
+        [
+          2098,
+          3032
+        ],
+        [
+          2097,
+          3023
+        ]
+      ],
+      "grid": "F8",
+      "note": "查据点保险箱，曾有区域作战笔记。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-charlie",
+      "name": "C据点 (Compound Charlie)",
+      "type": "poi",
+      "category": "electronics",
+      "items": [
+        "cpu",
+        "comms-module",
+        "infantry-invasion-plans"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          1656,
+          2084
+        ],
+        [
+          1662,
+          2075
+        ],
+        [
+          1673,
+          2067
+        ],
+        [
+          1680,
+          2060
+        ],
+        [
+          1691,
+          2063
+        ],
+        [
+          1701,
+          2068
+        ],
+        [
+          1710,
+          2077
+        ],
+        [
+          1710,
+          2087
+        ],
+        [
+          1702,
+          2093
+        ],
+        [
+          1694,
+          2104
+        ],
+        [
+          1684,
+          2117
+        ],
+        [
+          1674,
+          2127
+        ],
+        [
+          1660,
+          2123
+        ],
+        [
+          1650,
+          2116
+        ],
+        [
+          1645,
+          2107
+        ],
+        [
+          1648,
+          2097
+        ]
+      ],
+      "grid": "D5",
+      "note": "查电脑或科技包；步兵入侵计划曾在保险箱发现。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-delta",
+      "name": "D据点",
+      "type": "poi",
+      "category": "intel",
+      "items": [
+        "infantry-invasion-plans"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2777,
+          2140
+        ],
+        [
+          2787,
+          2128
+        ],
+        [
+          2795,
+          2129
+        ],
+        [
+          2802,
+          2137
+        ],
+        [
+          2800,
+          2152
+        ],
+        [
+          2804,
+          2163
+        ],
+        [
+          2812,
+          2167
+        ],
+        [
+          2814,
+          2176
+        ],
+        [
+          2806,
+          2187
+        ],
+        [
+          2804,
+          2198
+        ],
+        [
+          2795,
+          2202
+        ],
+        [
+          2779,
+          2201
+        ],
+        [
+          2773,
+          2195
+        ],
+        [
+          2772,
+          2185
+        ],
+        [
+          2765,
+          2180
+        ],
+        [
+          2753,
+          2175
+        ],
+        [
+          2750,
+          2168
+        ],
+        [
+          2759,
+          2165
+        ],
+        [
+          2769,
+          2166
+        ]
+      ],
+      "grid": "H5",
+      "note": "查据点保险箱，曾有步兵入侵计划。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://www.callofduty.com/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-bubun",
+      "name": "布本废车场 (Bubun Yard)",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "structural-alloy",
+        "alloyed-plating"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          761,
+          1988
+        ],
+        [
+          770,
+          1992
+        ],
+        [
+          782,
+          2001
+        ],
+        [
+          798,
+          2007
+        ],
+        [
+          815,
+          2017
+        ],
+        [
+          830,
+          2023
+        ],
+        [
+          845,
+          2027
+        ],
+        [
+          866,
+          2033
+        ],
+        [
+          884,
+          2040
+        ],
+        [
+          897,
+          2047
+        ],
+        [
+          897,
+          2058
+        ],
+        [
+          882,
+          2057
+        ],
+        [
+          867,
+          2051
+        ],
+        [
+          850,
+          2049
+        ],
+        [
+          831,
+          2042
+        ],
+        [
+          814,
+          2036
+        ],
+        [
+          796,
+          2027
+        ],
+        [
+          779,
+          2014
+        ],
+        [
+          765,
+          2009
+        ]
+      ],
+      "grid": "A4",
+      "note": "恩池西北侧土路旁的军车残骸区，查红色工具柜。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://www.youtube.com/watch?v=lhrC0oalv0U&t=32s https://codzmwiki.com/dmz/hajin?pin=bubun-yard https://dmzmap.com/guides/bubun-yard",
+      "approx": true,
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "mat-grande",
+      "name": "松岛码头豪宅塔 (La Grande Vie)",
+      "type": "poi",
+      "category": "tools",
+      "items": [
+        "high-tenacity-fibers",
+        "ballistic-fabric"
+      ],
+      "shape": "polygon",
+      "points": [
+        [
+          2938,
+          2711
+        ],
+        [
+          2942,
+          2704
+        ],
+        [
+          2955,
+          2703
+        ],
+        [
+          2961,
+          2706
+        ],
+        [
+          2965,
+          2714
+        ],
+        [
+          2969,
+          2722
+        ],
+        [
+          2965,
+          2728
+        ],
+        [
+          2957,
+          2729
+        ],
+        [
+          2949,
+          2726
+        ],
+        [
+          2939,
+          2726
+        ],
+        [
+          2935,
+          2719
+        ]
+      ],
+      "grid": "I7",
+      "note": "高韧度纤维和防弹织物查楼顶。乘电梯到上层，再走楼梯上顶。 来源: https://dmztracker.com/printer/ https://dmztracker.com/data/dmz-map.json https://dmzmap.com/hajin-locations/songdo-wharf https://dmztracker.gg/locations/la-grande-vie/ https://codzmwiki.com/_nuxt/V6nXXhRI.js",
+      "approx": true,
+      "updated": "2026-12-11"
+    }
+  ],
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "电子",
+      "color": "#55d9ff"
+    },
+    {
+      "id": "tools",
+      "name": "工具/零件",
+      "color": "#ffd166"
+    },
+    {
+      "id": "medical",
+      "name": "医疗",
+      "color": "#6aeca5"
+    },
+    {
+      "id": "chemicals",
+      "name": "化学/燃料",
+      "color": "#ef9aff"
+    },
+    {
+      "id": "valuables",
+      "name": "贵重物品",
+      "color": "#ffa066"
+    },
+    {
+      "id": "intel",
+      "name": "情报/文件",
+      "color": "#aabaff"
+    },
+    {
+      "id": "boss",
+      "name": "首领",
+      "color": "#ff4d4f"
+    }
+  ],
+  "materials": [
+    {
+      "id": "synthetics",
+      "name": "合成材料",
+      "en": "Synthetics",
+      "category": "tools",
+      "source": "https://dmztracker.com/printer/"
+    },
+    {
+      "id": "electronics",
+      "name": "电子设备",
+      "en": "Electronics",
+      "category": "electronics",
+      "source": "https://dmztracker.com/printer/"
+    },
+    {
+      "id": "chemicals",
+      "name": "化学药剂",
+      "en": "Chemicals",
+      "category": "chemicals",
+      "source": "https://dmztracker.com/printer/"
+    },
+    {
+      "id": "metals",
+      "name": "金属",
+      "en": "Metals",
+      "category": "tools",
+      "source": "https://dmztracker.com/printer/"
+    },
+    {
+      "id": "biomaterials",
+      "name": "生物材料",
+      "en": "Biomaterials",
+      "category": "medical",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "control-unit",
+      "name": "控制单元",
+      "en": "Control Unit",
+      "category": "electronics",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "detonators",
+      "name": "起爆器",
+      "en": "Detonators",
+      "category": "chemicals",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "electronic-sensors",
+      "name": "电子传感器",
+      "en": "Electronic Sensors",
+      "category": "electronics",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "reactive-metals",
+      "name": "活性金属",
+      "en": "Reactive Metals",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "rigid-synthetics",
+      "name": "硬质合成材料",
+      "en": "Rigid Synthetics",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "binding-catalyst",
+      "name": "束缚催化剂",
+      "en": "Binding Catalyst",
+      "category": "medical",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "cpu",
+      "name": "CPU",
+      "en": "CPU",
+      "category": "electronics",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "printed-circuit-board",
+      "name": "印刷电路板",
+      "en": "Printed Circuit Board",
+      "category": "electronics",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "stock-rod",
+      "name": "枪托连杆",
+      "en": "Stock Rod",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "structural-alloy",
+      "name": "结构合金",
+      "en": "Structural Alloy",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "high-tenacity-fibers",
+      "name": "高韧度纤维",
+      "en": "High-Tenacity Fibers",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "nylon-cloth",
+      "name": "尼龙布",
+      "en": "Nylon Cloth",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "nitro-compounds",
+      "name": "硝基化合物",
+      "en": "Nitro Compounds",
+      "category": "chemicals",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "alloyed-plating",
+      "name": "合金装甲",
+      "en": "Alloyed Plating",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/"
+    },
+    {
+      "id": "ballistic-fabric",
+      "name": "防弹织物",
+      "en": "Ballistic Fabric",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "comms-module",
+      "name": "通讯模块",
+      "en": "Comms Module",
+      "category": "electronics",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "nylon-laminate",
+      "name": "尼龙层压材料",
+      "en": "Nylon Laminate",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "power-regulator",
+      "name": "功率调节器",
+      "en": "Power Regulator",
+      "category": "electronics",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "stabilized-reagents",
+      "name": "稳定试剂",
+      "en": "Stabilized Reagents",
+      "category": "medical",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "turned-components",
+      "name": "车削零件",
+      "en": "Turned Components",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "volatile-explosives",
+      "name": "挥发性炸药",
+      "en": "Volatile Explosives",
+      "category": "chemicals",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "military-composites",
+      "name": "军用复合材料",
+      "en": "Military Composites",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "experimental-compounds",
+      "name": "实验化合物",
+      "en": "Experimental Compounds",
+      "category": "chemicals",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "nano-structured-alloy",
+      "name": "纳米结构合金",
+      "en": "Nano-Structured Alloy",
+      "category": "tools",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "prototype-rf-module",
+      "name": "原型射频模块",
+      "en": "Prototype RF Module",
+      "category": "electronics",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "regional-combat-notes",
+      "name": "区域作战笔记",
+      "en": "Regional Combat Notes",
+      "category": "intel",
+      "source": "https://codcentral.net/blog/mw4-dmz-ingredient-locations/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "specter-fabric-sample",
+      "name": "幽灵织物样本",
+      "en": "Specter Fabric Sample",
+      "category": "tools",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "sr-16-bio-agent-sample",
+      "name": "SR-16生物制剂样本",
+      "en": "SR-16 Bio Agent Sample",
+      "category": "medical",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "infantry-invasion-plans",
+      "name": "步兵入侵计划",
+      "en": "Infantry Invasion Plans",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "ballistic-flight-logs",
+      "name": "弹道飞行日志",
+      "en": "Ballistic Flight Logs",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "degraded-execution-footage",
+      "name": "失真处决影像",
+      "en": "Degraded Execution Footage",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "nuclear-program-files",
+      "name": "核计划文件",
+      "en": "Nuclear Program Files",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "encrypted-archive",
+      "name": "加密档案",
+      "en": "Encrypted Archive",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "wmd-manifest",
+      "name": "大规模杀伤性武器清单",
+      "en": "W.M.D Manifest",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "cipher-code-ledger",
+      "name": "密码登记册",
+      "en": "Cipher Code Ledger",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "foreign-intelligence-targets",
+      "name": "外国情报目标",
+      "en": "Foreign Intelligence Targets",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "sanctioned-assassination-list",
+      "name": "批准暗杀名单",
+      "en": "Sanctioned Assassination List",
+      "category": "intel",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "gold-skull",
+      "name": "金骷髅",
+      "en": "Gold Skull",
+      "category": "valuables",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
+    },
+    {
+      "id": "gold-bar",
+      "name": "金条",
+      "en": "Gold Bar",
+      "category": "valuables",
+      "source": "https://dmztracker.com/printer/",
+      "nameNote": "译名"
     }
   ]
 }
