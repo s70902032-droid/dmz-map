@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141a1e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>DMZ地图</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/favicon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./vendor/leaflet/leaflet.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>DMZ 地图 · 哈金</h1>
+    <button id="grid-toggle" type="button" aria-pressed="true">网格</button>
+    <button id="refresh" type="button">刷新</button>
+  </header>
+  <main>
+    <div id="map" aria-label="哈金战术地图"></div>
+    <section id="map-error" hidden>
+      <p>地图组件加载失败，请确认网页文件完整后重试。</p>
+      <button id="retry" type="button">重试</button>
+    </section>
+    <aside id="marker-panel" hidden aria-label="标记列表">
+      <button id="panel-toggle" type="button" aria-expanded="false" aria-controls="panel-body">标记列表 (0)</button>
+      <div id="panel-body" hidden>
+        <label for="search">搜索标记或定位网格</label>
+        <input id="search" type="search" placeholder="名称、备注或 H6" autocomplete="off">
+        <ul id="marker-list"></ul>
+        <p id="list-status" role="status"></p>
+      </div>
+    </aside>
+    <div id="toast" role="status" hidden></div>
+    <footer>底图：Call of Duty 官方哈金战术地图 © Activision，经 dmztracker.com 获取；坐标网格为社区拟合，仅供参考</footer>
+  </main>
+</body>
+</html>
