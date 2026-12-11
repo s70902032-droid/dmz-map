@@ -11,7 +11,7 @@ function cellOrigin(grid) {
     originY + (Number(match[2]) - 1) * size] : undefined;
 }
 
-function init() {
+async function init() {
   get("retry").onclick = () => location.reload();
   if (!window.L) {
     get("map-error").hidden = false;
@@ -27,7 +27,14 @@ function init() {
   const whole = bounds(0, 0, 4096, 4096);
   map.setMaxBounds(whole.pad(0.15));
   map.fitBounds(bounds(600, 760, 3480, 3560));
-  L.tileLayer("./tiles/{z}/{x}/{y}.webp", {
+  const assets = await window.DMZ_ASSETS.catch(() => ({ local: true, url: (p, f) => f }));
+  const BaseTiles = L.TileLayer.extend({
+    getTileUrl(coords) {
+      const path = `tiles/${coords.z}/${coords.x}/${coords.y}.webp`;
+      return assets.local ? "./" + path : assets.url(path, "./" + path);
+    }
+  });
+  new BaseTiles("", {
     tileSize: 256, minZoom: 0, maxZoom: 6, maxNativeZoom: 4, noWrap: true, bounds: whole
   }).addTo(map);
   const zoom = L.control.zoom({
