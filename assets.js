@@ -5,8 +5,9 @@ window.DMZ_ASSETS = (async () => {
   const cache = new Map();
   async function cached(key, loader) {
     try {
-      const db = await new Promise((res, rej) => { const r = indexedDB.open("dmz-map-assets", 1);
-        r.onupgradeneeded = () => r.result.createObjectStore("a"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+      const timeout = new Promise((_, rej) => setTimeout(() => rej(new Error("idb timeout")), 3000));
+      const db = await Promise.race([timeout, new Promise((res, rej) => { const r = indexedDB.open("dmz-map-assets", 1);
+        r.onupgradeneeded = () => r.result.createObjectStore("a"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); })]);
       const hit = await new Promise((res) => { const t = db.transaction("a").objectStore("a").get(key); t.onsuccess = () => res(t.result); t.onerror = () => res(null); });
       if (hit) return hit;
       const val = await loader();
