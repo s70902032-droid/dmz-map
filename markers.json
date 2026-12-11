@@ -1,4 +1,58 @@
 {
   "updated": "2026-12-11",
-  "markers": []
+  "markers": [],
+  "areas": [
+    {
+      "id": "tank-nurigo-grid",
+      "name": "坦克出没区域：努里戈购物中心 / The Grid",
+      "type": "boss",
+      "shape": "circle",
+      "x": 2642.0,
+      "y": 2505.0,
+      "r": 300.0,
+      "grid": "G6 H6 H7",
+      "note": "坦克（Battle Tank）是会移动的指挥官（Commander），没有固定刷新点，沿固定路线巡逻。这一带的目击点：努里戈购物中心南侧（市政厅旁街上）、北侧（警察局旁路上）、工地（挖掘机旁）、市政厅与DBN总部之间的路、努里戈西侧树下；dmzmap 标注 The Grid 路线在市区北侧和东侧一带。部分对局会同时出现多辆坦克（COD Central 观察到最多5辆）。靠近时干员会提示，小地图/战术地图上显示为金边黑色菱形坦克图标。打法：钻地弹（Impact Warhead）一发摧毁，先用阻网器（DDoS）定住它，瞄准它前方的路面；或在屋顶用 JOKR 打6～9发。残骸有3个可搜刮点。来源：codcentral.net/blog/mw4-dmz-tank、dmzmap.com/guides/battle-tank、dmztracker.com。范围为根据目击点估算，约略。",
+      "updated": "2026-12-11",
+      "approx": true
+    },
+    {
+      "id": "tank-imjin",
+      "name": "坦克出没区域：Imjin Farmland 稻米厂",
+      "type": "boss",
+      "shape": "circle",
+      "x": 1612.0,
+      "y": 2885.0,
+      "r": 220.0,
+      "grid": "D7 D8",
+      "note": "Imjin Farmland 的稻米厂（Rice Mill）附近，COD Central 目击在稻米厂西侧路上，之后坦克继续向西开；dmzmap 称通常在稻谷筒仓南侧一带转圈；dmztracker 也记录它在 Imjin Farmland 的道路上巡逻。打法同上：钻地弹一发，配合阻网器；或 JOKR。来源：codcentral.net、dmzmap.com、dmztracker.com。约略范围。",
+      "updated": "2026-12-11",
+      "approx": true
+    },
+    {
+      "id": "tank-casino",
+      "name": "坦克出没区域：Cheongun Village 天堂幸运赌场",
+      "type": "boss",
+      "shape": "circle",
+      "x": 2218.0,
+      "y": 1978.0,
+      "r": 200.0,
+      "grid": "F4",
+      "note": "Cheongun Village 的 Heavenly Luck Casino（天堂幸运赌场）前；dmzmap 称坦克在赌场南侧的主路上来回巡逻。来源：codcentral.net、dmzmap.com。约略范围。",
+      "updated": "2026-12-11",
+      "approx": true
+    },
+    {
+      "id": "tank-songdo",
+      "name": "坦克出没区域：Songdo Wharf",
+      "type": "boss",
+      "shape": "circle",
+      "x": 2956.0,
+      "y": 2736.0,
+      "r": 200.0,
+      "grid": "I7",
+      "note": "Songdo Wharf（松岛码头），地图东侧靠海一边；dmzmap 称坦克在 The Grid 东边的码头绕圈行驶。来源：codcentral.net、dmzmap.com。约略范围。",
+      "updated": "2026-12-11",
+      "approx": true
+    }
+  ]
 }
