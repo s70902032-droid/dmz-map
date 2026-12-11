@@ -1,4 +1,15 @@
 {
   "updated": "2026-12-11",
-  "markers": []
+  "markers": [
+    {
+      "id": "delay-test",
+      "name": "【测试】延迟检查",
+      "type": "poi",
+      "x": 1800,
+      "y": 2000,
+      "grid": "E4",
+      "note": "临时测试标记，稍后删除",
+      "updated": "2026-12-11"
+    }
+  ]
 }
